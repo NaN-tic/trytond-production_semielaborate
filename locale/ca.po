@@ -49,3 +49,7 @@ msgstr "Productes finals"
 msgctxt "model:ir.action,name:act_template_final_products_related"
 msgid "Final Products"
 msgstr "Productes finals"
+
+msgctxt "field:product.product-production.bom,bom_type:"
+msgid "Type"
+msgstr "Tipus"
